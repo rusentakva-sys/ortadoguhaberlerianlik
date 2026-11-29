@@ -429,5 +429,11 @@
 "lat": 39.7619,
 "lon": 64.3267
 },
-"afghanistan": null
+"afghanistan": null,
+"sirik": {
+"lat": 26.5177,
+"lon": 57.1018
+},
+"attacks": null,
+"minneapolis": null
 }

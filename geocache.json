@@ -528,5 +528,10 @@
 "lat": 25.6436,
 "lon": 57.7746
 },
-"al-sud": null
+"al-sud": null,
+"strikes": null,
+"al-khamis": {
+"lat": 15.1853,
+"lon": 43.5112
+}
 }

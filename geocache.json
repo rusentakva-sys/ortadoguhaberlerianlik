@@ -602,5 +602,10 @@
 "violation": null,
 "bombed military site": null,
 "us-israel": null,
-"us-israeli": null
+"us-israeli": null,
+"congress": null,
+"kadhimiya": {
+"lat": 33.4032,
+"lon": 44.3186
+}
 }
